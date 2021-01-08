@@ -1,0 +1,2 @@
+Willkommen in unseren Tutorials!
+[[Xoops 2.6]]
